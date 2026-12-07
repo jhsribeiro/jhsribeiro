@@ -20,7 +20,7 @@ Transformo dados desestruturados em pipelines auditáveis, sistemas de RAG avali
 
 <div align="center">
   <a href="https://jhsribeiro.github.io" target="_blank"><img src="https://img.shields.io/badge/Portf%C3%B3lio-BD4926?style=for-the-badge&logo=githubpages&logoColor=F8F7F3" alt="Portfólio" /></a>
-  <a href="https://www.linkedin.com/in/jhiovanasilva/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-272923?style=for-the-badge&logo=linkedin&logoColor=FF9B75" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/jhiovanaribeiro" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-272923?style=for-the-badge&logo=linkedin&logoColor=FF9B75" alt="LinkedIn" /></a>
   <a href="mailto:jhiovanasribeiro@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-272923?style=for-the-badge&logo=gmail&logoColor=FF9B75" alt="Gmail" /></a>
   <a href="https://www.instagram.com/jhsribeiro/" target="_blank"><img src="https://img.shields.io/badge/Instagram-272923?style=for-the-badge&logo=instagram&logoColor=FF9B75" alt="Instagram" /></a>
 </div>
