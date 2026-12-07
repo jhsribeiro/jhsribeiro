@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 68" width="1200" height="68" fill="none">
+  <rect x="1" y="1" width="1198" height="66" rx="14" fill="#fdfcf9" stroke="#dedfd7" stroke-width="1.5" />
+  <circle cx="32" cy="34" r="5" fill="#bd4926" />
+  <text x="48" y="38" fill="#63655e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" letter-spacing="0.4">
+    &lt;/&gt; Construindo com propósito. Validando com dados.
+  </text>
+  <text x="1168" y="38" text-anchor="end" fill="#bd4926" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="0.6">
+    jhsribeiro.github.io ↗
+  </text>
+</svg>

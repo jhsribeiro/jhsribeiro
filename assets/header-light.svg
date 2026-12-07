@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" fill="none">
+  <defs>
+    <pattern id="dotsLight" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.9" fill="#63655e" opacity="0.22" />
+    </pattern>
+    <radialGradient id="orbLight" cx="42%" cy="38%" r="60%">
+      <stop offset="0%" stop-color="#ffedce" />
+      <stop offset="55%" stop-color="#fca171" />
+      <stop offset="100%" stop-color="#dc5528" />
+    </radialGradient>
+    <pattern id="orbGridLight" width="9" height="9" patternUnits="userSpaceOnUse">
+      <path d="M9 0H0V9" fill="none" stroke="#9d3f20" stroke-width="0.55" />
+    </pattern>
+    <clipPath id="orbClipLight">
+      <circle cx="965" cy="140" r="56" />
+    </clipPath>
+    <clipPath id="cardClipLight">
+      <rect x="2" y="2" width="1196" height="276" rx="18" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClipLight)">
+    <rect x="680" y="0" width="520" height="280" fill="url(#dotsLight)" />
+
+    <!-- Right side: DataOrbit (atom / orbits) -->
+    <g>
+      <g fill="none" stroke="#272923" stroke-opacity="0.18">
+        <circle cx="965" cy="140" r="96" stroke-dasharray="3 6" />
+        <circle cx="965" cy="140" r="136" />
+        <ellipse cx="965" cy="140" rx="148" ry="60" transform="rotate(-35 965 140)" />
+        <ellipse cx="965" cy="140" rx="140" ry="54" transform="rotate(39 965 140)" />
+        <path d="M965 10V270M805 140H1125" stroke-dasharray="3 7" />
+      </g>
+
+      <circle cx="965" cy="140" r="64" fill="#e8723c" opacity="0.12" />
+      <circle cx="965" cy="140" r="56" fill="url(#orbLight)" />
+      <g clip-path="url(#orbClipLight)">
+        <circle cx="965" cy="140" r="56" fill="url(#orbGridLight)" />
+        <g fill="none" stroke="#9d3f20" stroke-width="0.65" opacity="0.52">
+          <ellipse cx="965" cy="140" rx="27" ry="56" />
+          <ellipse cx="965" cy="140" rx="45" ry="56" />
+          <ellipse cx="965" cy="140" rx="56" ry="22" />
+          <ellipse cx="965" cy="140" rx="56" ry="42" />
+        </g>
+      </g>
+
+      <circle cx="852" cy="218" r="4.5" fill="#d45a30" />
+      <circle cx="1084" cy="68" r="4" fill="#d45a30" />
+      <circle cx="1048" cy="245" r="3.5" fill="#d45a30" />
+
+      <g>
+        <rect x="774" y="54" width="76" height="28" rx="7" fill="#fdfcf9" stroke="#dedfd7" />
+        <circle cx="790" cy="68" r="3" fill="#bd4926" />
+        <text x="800" y="72" fill="#272923" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="0.8">DADOS</text>
+      </g>
+      <g>
+        <rect x="1045" y="126" width="124" height="28" rx="7" fill="#fdfcf9" stroke="#dedfd7" />
+        <circle cx="1061" cy="140" r="3" fill="#bd4926" />
+        <text x="1071" y="144" fill="#272923" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="0.6">IA GENERATIVA</text>
+      </g>
+      <g>
+        <rect x="822" y="226" width="110" height="28" rx="7" fill="#fdfcf9" stroke="#dedfd7" />
+        <circle cx="838" cy="240" r="3" fill="#bd4926" />
+        <text x="848" y="244" fill="#272923" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="0.8">ENGENHARIA</text>
+      </g>
+      <text x="1165" y="30" text-anchor="end" fill="#63655e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="0.8">IDEIAS → IMPACTO</text>
+    </g>
+
+    <!-- Left side: Brand & Typography -->
+    <g transform="translate(52, 42)">
+      <rect x="0" y="0" width="36" height="36" rx="8" fill="#272923" />
+      <text x="18" y="23" text-anchor="middle" fill="#f8f7f3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="700">jr<tspan fill="#f97316">.</tspan></text>
+      <text x="48" y="23" fill="#272923" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="15" font-weight="600">jhiovana ribeiro<tspan fill="#bd4926">.</tspan></text>
+
+      <text x="0" y="92" fill="#272923" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.8">
+        Dados que conectam.
+      </text>
+      <text x="0" y="138" fill="#272923" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.8">
+        Inteligência que <tspan fill="#bd4926" font-style="italic" font-family="Georgia, 'Times New Roman', serif" font-weight="400">gera impacto.</tspan>
+      </text>
+
+      <text x="0" y="176" fill="#63655e" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="16" font-weight="500">
+        Dados, Banco de Dados <tspan fill="#bd4926">&amp;</tspan> IA Generativa · Brasília, Brasil
+      </text>
+    </g>
+  </g>
+</svg>
