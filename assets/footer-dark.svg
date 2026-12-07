@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 68" width="1200" height="68" fill="none">
-  <rect x="1" y="1" width="1198" height="66" rx="14" fill="#222621" stroke="#3c423b" stroke-width="1.5" />
-  <circle cx="32" cy="34" r="5" fill="#ff9b75" />
-  <text x="48" y="38" fill="#bec3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" letter-spacing="0.4">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 56" width="1200" height="56" fill="none">
+  <line x1="0" y1="1" x2="1200" y2="1" stroke="#3c423b" stroke-width="1" />
+  <circle cx="16" cy="30" r="4.5" fill="#ff9b75" />
+  <text x="32" y="34" fill="#bec3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" letter-spacing="0.4">
     &lt;/&gt; Construindo com propósito. Validando com dados.
   </text>
-  <text x="1168" y="38" text-anchor="end" fill="#ff9b75" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="0.6">
+  <text x="1188" y="34" text-anchor="end" fill="#ff9b75" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="0.6">
     jhsribeiro.github.io ↗
   </text>
 </svg>

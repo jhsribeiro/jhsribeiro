@@ -2,30 +2,9 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" />
-    <img src="assets/header-dark.svg" width="100%" alt="Jhiovana Ribeiro — Dados, Banco de Dados & IA Generativa" />
+    <img src="assets/header-dark.svg" width="100%" alt="Olá, eu sou a Jhiovana! — Banco de Dados & Big Data | Residência em IA" />
   </picture>
 </div>
-
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=IBM+Plex+Mono&weight=500&size=19&duration=3000&pause=1000&color=E8723C&center=true&vCenter=true&width=760&height=42&lines=Ol%C3%A1%2C+eu+sou+a+Jhiovana!;Banco+de+Dados+%26+Big+Data+%7C+Resid%C3%AAncia+em+IA;Pipelines+Audit%C3%A1veis%2C+RAG+%26+Agentes+Aut%C3%B4nomos" alt="Typing SVG" />
-</div>
-
-<div align="center">
-  <a href="https://jhsribeiro.github.io" target="_blank">
-    <img src="https://img.shields.io/badge/Portf%C3%B3lio-BD4926?style=for-the-badge&logo=githubpages&logoColor=F8F7F3" alt="Portfólio" />
-  </a>
-  <a href="https://www.linkedin.com/in/jhiovanasilva/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-272923?style=for-the-badge&logo=linkedin&logoColor=FF9B75" alt="LinkedIn" />
-  </a>
-  <a href="mailto:jhiovanasribeiro@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-272923?style=for-the-badge&logo=gmail&logoColor=FF9B75" alt="Gmail" />
-  </a>
-  <a href="https://www.instagram.com/jhsribeiro/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-272923?style=for-the-badge&logo=instagram&logoColor=FF9B75" alt="Instagram" />
-  </a>
-</div>
-
-<br/>
 
 ## Sobre Mim
 
@@ -36,6 +15,15 @@ Transformo dados desestruturados em pipelines auditáveis, sistemas de RAG avali
 - **Governança & BI:** Estruturação de dados, pipelines de ETL e criação de dashboards analíticos no Power BI (Power Query / DAX) no setor público.
 - **IA Generativa & Agentes:** Construção de arquiteturas **RAG (Retrieval-Augmented Generation)** e orquestração de **agentes e multiagentes autônomos** com LangChain, LangGraph e Google Gemini API.
 - **Engenharia & Back-end:** Modelagem de dados relacionais (PostgreSQL / MySQL) e desenvolvimento de APIs RESTful integradas com Python, FastAPI e Node.js.
+
+<br/>
+
+<div align="center">
+  <a href="https://jhsribeiro.github.io" target="_blank"><img src="https://img.shields.io/badge/Portf%C3%B3lio-BD4926?style=for-the-badge&logo=githubpages&logoColor=F8F7F3" alt="Portfólio" /></a>
+  <a href="https://www.linkedin.com/in/jhiovanasilva/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-272923?style=for-the-badge&logo=linkedin&logoColor=FF9B75" alt="LinkedIn" /></a>
+  <a href="mailto:jhiovanasribeiro@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-272923?style=for-the-badge&logo=gmail&logoColor=FF9B75" alt="Gmail" /></a>
+  <a href="https://www.instagram.com/jhsribeiro/" target="_blank"><img src="https://img.shields.io/badge/Instagram-272923?style=for-the-badge&logo=instagram&logoColor=FF9B75" alt="Instagram" /></a>
+</div>
 
 ---
 
@@ -98,6 +86,10 @@ Transformo dados desestruturados em pipelines auditáveis, sistemas de RAG avali
 
 <div align="center">
   <a href="https://jhsribeiro.github.io" target="_blank">
-    <img src="assets/footer-dark.svg" width="100%" alt="Construindo com propósito. Validando com dados." />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg" />
+      <img src="assets/footer-dark.svg" width="100%" alt="Construindo com propósito. Validando com dados." />
+    </picture>
   </a>
 </div>

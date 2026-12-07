@@ -78,16 +78,21 @@
       <text x="48" y="23" fill="#f2f1e9" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="15" font-weight="600">jhiovana ribeiro<tspan fill="#ff9b75">.</tspan></text>
 
       <!-- Main headline -->
-      <text x="0" y="92" fill="#f2f1e9" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.8">
-        Dados que conectam.
-      </text>
-      <text x="0" y="138" fill="#f2f1e9" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.8">
-        Inteligência que <tspan fill="#ff9b75" font-style="italic" font-family="Georgia, 'Times New Roman', serif" font-weight="400">gera impacto.</tspan>
+      <text x="0" y="96" fill="#f2f1e9" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.8">
+        Olá, eu sou a <tspan fill="#ff9b75" font-style="italic" font-family="Georgia, 'Times New Roman', serif" font-weight="400">Jhiovana!</tspan>
       </text>
 
-      <!-- Subtitle -->
-      <text x="0" y="176" fill="#bec3b8" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="16" font-weight="500">
-        Dados, Banco de Dados <tspan fill="#ff9b75">&amp;</tspan> IA Generativa · Brasília, Brasil
+      <!-- Roles & Focus -->
+      <text x="0" y="138" fill="#f2f1e9" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="19" font-weight="500">
+        Banco de Dados <tspan fill="#ff9b75">&amp;</tspan> Big Data <tspan fill="#ff9b75">|</tspan> Residência em IA
+      </text>
+      <text x="0" y="168" fill="#ff9b75" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" font-weight="500">
+        Engenharia de Dados, RAG &amp; Agentes de IA
+      </text>
+
+      <!-- Location -->
+      <text x="0" y="204" fill="#bec3b8" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="14" font-weight="400">
+        Brasília, Brasil
       </text>
     </g>
   </g>
