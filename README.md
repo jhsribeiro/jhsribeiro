@@ -1,8 +1,8 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" />
-    <img src="assets/header-dark.svg" width="100%" alt="Olá, eu sou a Jhiovana! — Banco de Dados & Big Data | Residência em IA" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg?v=2" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg?v=2" />
+    <img src="assets/header-dark.svg?v=2" width="100%" alt="Olá, eu sou a Jhiovana! — Banco de Dados & Big Data | Residência em IA" />
   </picture>
 </div>
 
@@ -64,8 +64,16 @@ Transformo dados desestruturados em pipelines auditáveis, sistemas de RAG avali
 ## Estatísticas no GitHub
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=jhsribeiro&show_icons=true&bg_color=191c19&border_color=3c423b&title_color=ff9b75&icon_color=fca171&text_color=f2f1e9&ring_color=bd4926&locale=pt-br" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jhsribeiro&layout=compact&bg_color=191c19&border_color=3c423b&title_color=ff9b75&text_color=f2f1e9&locale=pt-br" alt="Top Languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jhsribeiro/jhsribeiro/output/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jhsribeiro/jhsribeiro/output/stats-light.svg" />
+    <img height="185" src="https://raw.githubusercontent.com/jhsribeiro/jhsribeiro/output/stats-dark.svg" alt="Estatísticas no GitHub" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jhsribeiro/jhsribeiro/output/langs-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jhsribeiro/jhsribeiro/output/langs-light.svg" />
+    <img height="185" src="https://raw.githubusercontent.com/jhsribeiro/jhsribeiro/output/langs-dark.svg" alt="Linguagens Mais Usadas" />
+  </picture>
 </div>
 
 <div align="center">
@@ -87,9 +95,9 @@ Transformo dados desestruturados em pipelines auditáveis, sistemas de RAG avali
 <div align="center">
   <a href="https://jhsribeiro.github.io" target="_blank">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg" />
-      <img src="assets/footer-dark.svg" width="100%" alt="Construindo com propósito. Validando com dados." />
+      <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg?v=2" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg?v=2" />
+      <img src="assets/footer-dark.svg?v=2" width="100%" alt="Construindo com propósito. Validando com dados." />
     </picture>
   </a>
 </div>
