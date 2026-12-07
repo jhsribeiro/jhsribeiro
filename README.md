@@ -73,7 +73,11 @@ Transformo dados desestruturados em pipelines auditáveis, sistemas de RAG avali
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=jhsribeiro&background=191c19&border=3c423b&ring=bd4926&fire=ff9b75&currStreakLabel=fca171&sideLabels=f2f1e9&currStreakNum=f2f1e9&sideNums=f2f1e9&dates=bec3b8&locale=pt_BR" alt="GitHub Streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=jhsribeiro&background=191c19&border=3c423b&ring=bd4926&fire=ff9b75&currStreakLabel=fca171&sideLabels=f2f1e9&currStreakNum=f2f1e9&sideNums=f2f1e9&dates=bec3b8&locale=pt_BR" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=jhsribeiro&background=f8f7f3&border=dedfd7&ring=bd4926&fire=d45a30&currStreakLabel=bd4926&sideLabels=272923&currStreakNum=272923&sideNums=272923&dates=63655e&locale=pt_BR" />
+    <img src="https://streak-stats.demolab.com?user=jhsribeiro&background=191c19&border=3c423b&ring=bd4926&fire=ff9b75&currStreakLabel=fca171&sideLabels=f2f1e9&currStreakNum=f2f1e9&sideNums=f2f1e9&dates=bec3b8&locale=pt_BR" alt="GitHub Streak" />
+  </picture>
 </div>
 
 <br/>
