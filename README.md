@@ -25,8 +25,6 @@ Transformo dados desestruturados em pipelines auditáveis, sistemas de RAG avali
   <a href="https://www.instagram.com/jhsribeiro/" target="_blank"><img src="https://img.shields.io/badge/Instagram-272923?style=for-the-badge&logo=instagram&logoColor=FF9B75" alt="Instagram" /></a>
 </div>
 
----
-
 ## Stack Tecnológica
 
 <div align="center">
@@ -58,8 +56,6 @@ Transformo dados desestruturados em pipelines auditáveis, sistemas de RAG avali
 ![Git](https://img.shields.io/badge/Git-222621?style=for-the-badge&logo=git&logoColor=FFEDCE)
 
 </div>
-
----
 
 ## Estatísticas no GitHub
 
